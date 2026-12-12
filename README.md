@@ -1,5 +1,9 @@
 # vibe-shader · Meridian
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1346497002.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872136577&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 **天穹折光 / Meridian** 是本分支的实验性视觉重构。项目仍叫 `vibe-shader`，面向 Minecraft Java / Iris；没有重新加入体素描边、Code Pulse 或整屏彩色滤镜。
 
 稳定发布历史仍为 **0.2.1**。本分支是尚待 Minecraft 实机验收的预览，不是已验证的新稳定版；`manifest.json` 暂保留稳定版本号。
