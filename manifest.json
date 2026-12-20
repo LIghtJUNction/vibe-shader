@@ -1,6 +1,6 @@
 {
   "name": "vibe-shader",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "target": "Minecraft Java Edition 26.2+ / Iris-first shaderpack; OptiFine legacy layout",
   "glsl": "330 compatibility",
   "dimensions": [
